@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 035｜Building-Block Reconstruction: rebuilds the photo's subject as a single LEGO / Minecraft-style voxel-block collectible — blocky proportions, a clean silhouette and visible module layers in matte ABS plastic with seams and soft contact shadows, in bright saturated brick colours (red, yellow, blue, green, orange, purple) drawn from the photo — set on a plain, much lighter background with only a small base or shadow. A short title and a few tags in pixel or instruction-manual style type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-035 or asks for LEGO, voxel, pixel-block or toy-collectible reconstruction from a photo.",
-  "short_description": "积木重构：把照片主体搭成一件明艳、可识别的哑光像素积木收藏品",
+  "short_description": "明艳塑料砖·体素拼搭·潮玩收藏盒：把照片主体搭成一件明艳、可识别的哑光像素积木收藏品",
   "zh-CN": {
-    "name": "积木重构",
+    "name": "明艳塑料砖·体素拼搭·潮玩收藏盒",
+    "old_name": "积木重构",
+    "open": "带圆凸点的哑光塑料砖咬合在一起，拼出人、咖啡杯和帽子。砖缝清清楚楚，像刚拆盒的摆件。",
+    "points": [
+      {
+        "title": "吸管还抵在嘴边",
+        "text": "海边喝饮料那张，连深黑长裙都拼成了带缝的塑料块。人拼得方方正正，弯吸管却还抵在嘴边，像喝到一半被按了暂停。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "连冰块都有圆凸点",
+        "text": "手端咖啡那张，连杯里的冰块居然也长出了圆形凸点。半透明棕砖斜浮在哑光杯面上，靠那点透光还认得出是冰。可硬棱角配着凸点，整杯咖啡成了化不了的玩具。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "主体用高饱和积木色块抢眼，靠接缝和凸点撑出厚度。背景退成更浅的纯色，配一点底影托底。写提示词把这两层分开定好，再杂的景也能收成摆件。",
+    "trick_prompt": "主体按体素模块化拼搭为哑光塑料积木，保留清晰砖缝、圆形凸点和高饱和净色块；背景用更浅纯色配少量底影，搭少量像素短字。",
+    "when": "动作清楚、带着小物件的照片就能用：端杯的手、托腮的人像、盘腿戴帽子的全身照。",
     "tagline": "把照片主体搭成一件明艳、一眼能认出来的像素积木收藏品。",
     "look": "照片主体被重新拼搭成乐高或 Minecraft 式的体素积木：方块化的比例、清楚的剪影、一层层的模块，最有特点的部位稍作夸张，但不强行拟人。材质是哑光 ABS 塑料，块与块之间有拼缝和柔和接触阴影；颜色从照片出发，变成鲜红、亮黄、纯蓝、鲜绿这类饱满干净的积木色。背景是更浅的大面积纯色，只有一小块底座或阴影托住主体，再配一个简短标题和几枚像素或说明书式的小标签。",
     "traits": ["像素积木", "哑光 ABS", "明艳色", "单一主体", "收藏品"],
