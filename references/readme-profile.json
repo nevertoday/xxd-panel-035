@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 035｜Building-Block Reconstruction: rebuilds the photo's subject as a single LEGO / Minecraft-style voxel-block collectible — blocky proportions, a clean silhouette and visible module layers in matte ABS plastic with seams and soft contact shadows, in bright saturated brick colours (red, yellow, blue, green, orange, purple) drawn from the photo — set on a plain, much lighter background with only a small base or shadow. A short title and a few tags in pixel or instruction-manual style type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-035 or asks for LEGO, voxel, pixel-block or toy-collectible reconstruction from a photo.",
+  "skill_description": "XXD Panel 035｜Bright Plastic Bricks · Voxel Assembly · Designer Toy Box: rebuilds the photo's subject as a single LEGO / Minecraft-style voxel-block collectible — blocky proportions, a clean silhouette and visible module layers in matte ABS plastic with seams and soft contact shadows, in bright saturated brick colours (red, yellow, blue, green, orange, purple) drawn from the photo — set on a plain, much lighter background with only a small base or shadow. A short title and a few tags in pixel or instruction-manual style type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-035 or asks for LEGO, voxel, pixel-block or toy-collectible reconstruction from a photo. Formerly Building-Block Reconstruction.",
   "short_description": "明艳塑料砖·体素拼搭·潮玩收藏盒：把照片主体搭成一件明艳、可识别的哑光像素积木收藏品",
   "zh-CN": {
     "name": "明艳塑料砖·体素拼搭·潮玩收藏盒",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Building-Block Reconstruction",
+    "name": "Bright Plastic Bricks · Voxel Assembly · Designer Toy Box",
+    "old_name": "Building-Block Reconstruction",
+    "open": "Matte plastic bricks with round studs lock together to build people, coffee cups and hats. Every seam stays crisp, like a figurine fresh out of the box.",
+    "points": [
+      {
+        "title": "Straw still pressed to their lips",
+        "text": "In the shot of someone drinking at the beach, even the long deep-black dress turns into seamed plastic blocks. The person is built boxy and square, yet the bent straw stays pressed to their lips. It looks like someone hit pause mid-sip.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "Even the ice cubes have round studs",
+        "text": "In the shot of the hand holding coffee, even the ice cubes in the cup sprout round studs. Translucent brown bricks float at an angle on the matte coffee surface. You can still recognise them as ice from that bit of light coming through, yet the sharp corners and studs turn the whole iced coffee into a toy that can't melt.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "Keep the subject in highly saturated brick colour blocks so it grabs the eye, using seams and round studs to build depth. Pull the background back to a lighter solid colour with a soft contact shadow underneath. Set those two layers separately in your prompt, and even a cluttered scene settles into a tidy display piece.",
+    "trick_prompt": "Build the subject through modular voxel assembly out of matte plastic bricks, keeping clear seams, round studs and highly saturated clean colour blocks; set it against a lighter solid-colour background with a touch of contact shadow, paired with a short pixelated phrase.",
+    "when": "Works on any photo with a clear pose and a small prop: a hand holding a cup, a chin-on-hand portrait, or a full-body shot of someone sitting cross-legged in a hat.",
     "tagline": "Rebuilds the subject of your photo as one bright, instantly recognisable voxel-block collectible.",
     "look": "The subject is rebuilt in LEGO or Minecraft-style voxel blocks: blocky proportions, a clean silhouette and visible module layers, with its most distinctive part slightly exaggerated but never forced into a cartoon character. The surface is matte ABS plastic with seams between bricks and soft contact shadows, and the colours start from the photo and become full, clean brick colours such as bright red, yellow, pure blue and green. The background is a wide, lighter plain colour with only a small base or shadow under the model, plus a short title and a few pixel or instruction-manual style tags.",
     "traits": ["Voxel blocks", "Matte ABS", "Bright colour", "Single subject", "Collectible"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "ブロック再構築",
-    "tagline": "写真の主役を、鮮やかで一目でわかるボクセルブロックのコレクティブルに組み直します。",
+    "name": "鮮やかなブロック・ボクセルの組み立て・アートトイの箱",
+    "old_name": "ブロック再構築",
+    "open": "丸い突起がついたマットなプラスチックブロックをかみ合わせて、人やコーヒーカップ、帽子を形作っています。ブロックの継ぎ目もくっきりしていて、箱から出したばかりの置物のようです。",
+    "points": [
+      {
+        "title": "まだ口元に当たるストロー",
+        "text": "海辺で飲み物を飲む1枚では、深い黒のロングドレスまで継ぎ目のはっきりしたプラスチックブロックで組まれています。人はカクカクと四角く組まれているのに、曲がったストローはまだ口元に当たったままです。飲んでいる途中で一時停止ボタンを押されたように見えます。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "氷にまで丸い突起",
+        "text": "手にコーヒーを持った1枚では、カップの中の氷にまで丸い突起が生えています。半透明の茶色いブロックがマットなコーヒーの表面に斜めに浮かんでいて、そのわずかな透け感のおかげで氷だと分かります。ただ、かっちりした角と突起が合わさって、コーヒーまるごと1杯が溶けないおもちゃになっています。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "主役は高彩度のブロック色面で目を引き、ブロックの継ぎ目と丸い突起で厚みを出しています。背景はより淡い単色におさえて、わずかな接触影を添えて主役が浮かないようにします。プロンプトでこの2層を分けて指定しておけば、ごちゃついた風景でも置物のようにおさまります。",
+    "trick_prompt": "被写体はボクセルの組み立てでモジュール式のマットなプラスチックブロックとして構成し、明確なブロックの継ぎ目、丸い突起、高彩度でクリーンな色面を残す。背景はより淡い単色にわずかな接触影を合わせ、ピクセル調の短い文字をごく少し添える。",
+    "when": "動きがはっきりしていて、小物が写っている写真に合います。カップを持つ手、頬杖をつく人の写真、あぐらをかいて帽子をかぶった全身写真などです。",
+    "tagline": "写真の主役を、鮮やかで一目でそれと分かるボクセルブロックのコレクションアイテムに組み立てます。",
     "look": "主役を LEGO や Minecraft 風のボクセルブロックで組み直します。角ばった比率、すっきりしたシルエット、層になったモジュールで形をつくり、いちばんの特徴は少し強調しますが、無理に擬人化はしません。素材はつや消しの ABS 樹脂で、ブロックの継ぎ目と柔らかい接地影が見えます。色は写真から出発し、鮮やかな赤、明るい黄、純粋な青、緑のような、澄んで満ちたブロックの色になります。背景はより淡い広い無地で、小さな台座か影だけが主役を支え、短いタイトルとピクセル風や組立説明書風の小さなタグを添えます。",
-    "traits": ["ボクセルブロック", "つや消し ABS", "鮮やかな色", "単一の主役", "コレクティブル"],
+    "traits": ["ボクセルブロック", "マットABS樹脂", "鮮やかな色", "主役は1つ", "コレクションアイテム"],
     "good": [
       "形がシンプルな主役が一つの写真：柴犬、クラシックカー、灯台、サボテンの鉢",
       "色のはっきりした物や建物：赤い電話ボックス、黄色いタクシー、色とりどりの小屋",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "블록 재구성",
-    "tagline": "사진의 주인공을 선명하고 한눈에 알아볼 수 있는 복셀 블록 컬렉터블로 다시 조립합니다.",
+    "name": "선명한 플라스틱 블록 · 복셀 조립 · 아트토이 박스",
+    "old_name": "블록 재구성",
+    "open": "둥근 돌기가 있는 무광 플라스틱 블록이 서로 딱 맞물려 사람, 커피컵, 모자를 만들어요. 블록 이음새가 또렷해서 막 상자에서 꺼낸 장식품 같아요.",
+    "points": [
+      {
+        "title": "입가에 그대로 닿은 빨대",
+        "text": "바닷가에서 음료를 마시는 그림을 보면, 짙은 검은색 롱드레스까지 이음새가 보이는 플라스틱 블록으로 조립돼 있어요. 사람은 네모반듯한데 꺾인 빨대는 입가에 그대로 닿아 있어요. 마시던 중에 누군가 일시정지 버튼을 누른 것 같아요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "얼음에도 생긴 둥근 돌기",
+        "text": "손으로 커피를 든 그림은 컵 안의 얼음에까지 둥근 돌기가 생겼어요. 반투명한 갈색 블록이 무광 커피 표면 위에 비스듬히 떠 있는데, 빛이 살짝 투과돼서 얼음인 걸 알아볼 수 있어요. 하지만 각진 모서리에 돌기까지 더해지니, 커피 한 잔 전체가 녹지 않는 장난감이 됐어요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "피사체는 고채도 블록 색면으로 시선을 끌고, 이음새와 돌기로 두께감을 살려요. 배경은 더 밝은 단색으로 뒤로 빼고, 바닥 그림자만 살짝 깔아 받쳐 줘요. 프롬프트에서 피사체와 배경을 이렇게 나눠 적어 두면, 아무리 복잡한 풍경도 장식품처럼 깔끔하게 정리돼요.",
+    "trick_prompt": "주 피사체를 모듈식 복셀 조립 방식의 무광 플라스틱 블록으로 표현하고, 선명한 블록 이음새와 둥근 돌기, 고채도의 깨끗한 색면을 유지함. 배경은 더 밝은 단색에 약간의 바닥 그림자만 두고, 짧은 픽셀 문구를 소량 배치함.",
+    "when": "동작이 분명하고 작은 소품이 함께 있는 사진이면 쓰기 좋아요. 컵을 든 손, 턱을 괸 인물 사진, 양반다리로 앉아 모자를 쓴 전신 사진이요.",
+    "tagline": "사진 속 피사체를 복셀 블록으로 조립해 색감이 선명하고 한눈에 알아볼 수 있는 수집품으로 만듭니다.",
     "look": "주인공을 레고나 마인크래프트 같은 복셀 블록으로 다시 쌓습니다. 각진 비율, 깔끔한 실루엣, 층층이 쌓인 모듈로 형태를 만들고 가장 특징적인 부분은 살짝 과장하지만 억지로 의인화하지는 않습니다. 재질은 무광 ABS 플라스틱으로 블록 사이 이음새와 부드러운 접지 그림자가 보입니다. 색은 사진에서 출발해 선명한 빨강, 밝은 노랑, 순수한 파랑, 초록처럼 꽉 차고 깨끗한 블록 색이 됩니다. 배경은 더 연한 넓은 단색이고 작은 받침이나 그림자만 주인공을 받치며, 짧은 제목과 픽셀풍이나 조립 설명서풍의 작은 태그를 곁들입니다.",
-    "traits": ["복셀 블록", "무광 ABS", "선명한 색", "단일 주인공", "컬렉터블"],
+    "traits": ["복셀 블록", "무광 ABS", "선명한 색감", "단일 피사체", "수집품"],
     "good": [
       "형태가 단순한 주인공 하나가 있는 사진: 시바견, 클래식 자동차, 등대, 선인장 화분",
       "색이 뚜렷한 사물이나 건물: 빨간 공중전화 부스, 노란 택시, 알록달록한 작은 집",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "إعادة بناء المكعبات",
-    "tagline": "يعيد بناء موضوع صورتك قطعةً واحدة زاهية من مكعبات فوكسل تُعرف من النظرة الأولى.",
+    "name": "مكعبات بلاستيكية زاهية · تركيب الفوكسلات · علبة مجسم فني",
+    "old_name": "إعادة بناء المكعبات",
+    "open": "تتشابك مكعبات بلاستيكية غير لامعة ذات نتوءات دائرية لتبني شخصاً وكوب قهوة وقبعة. فواصل التركيب واضحة تماماً، كأن المجسم خرج للتو من علبته.",
+    "points": [
+      {
+        "title": "المصاصة ما زالت عند الفم",
+        "text": "في صورة الشخص الذي يشرب مشروباً على الشاطئ، حتى الفستان الأسود الداكن الطويل تحوّل إلى كتل بلاستيكية ذات فواصل واضحة. بُني الشخص مربع الشكل، لكن المصاصة المنحنية بقيت ملاصقة للفم. المشهد يبدو كأن أحداً ضغط زر الإيقاف المؤقت في منتصف الرشفة.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "حتى الثلج له نتوءات دائرية",
+        "text": "في صورة اليد التي تحمل القهوة، حتى الثلج داخل الكوب ظهرت فوقه نتوءات دائرية. تطفو مكعبات بنية شبه شفافة مائلة على سطح القهوة غير اللامع، ولمحة الضوء النافذ عبرها تكفي لنعرف أنها ثلج. لكن الحواف الحادة مع النتوءات حوّلت كوب القهوة كله إلى لعبة لا تذوب.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "في تركيب الفوكسلات، يخطف الموضوع العين بكتل مكعبات ذات ألوان عالية التشبع، وتُظهر فواصل التركيب والنتوءات الدائرية سماكته. وتتراجع الخلفية إلى لون مصمت أفتح مع ظل سفلي خفيف يحمل الموضوع. عند فصل هاتين الطبقتين في الموجّه، ينتظم حتى المشهد المزدحم في هيئة مجسم.",
+    "trick_prompt": "الموضوع مُجمّع على هيئة وحدات بأسلوب تركيب الفوكسلات من مكعبات بلاستيكية غير لامعة، مع فواصل تركيب واضحة ونتوءات دائرية وكتل ألوان صافية عالية التشبع؛ والخلفية بلون مصمت أفتح مع ظل سفلي خفيف، وتُضاف بضع كلمات قصيرة بأسلوب بكسلي.",
+    "when": "تنجح هذه الطريقة مع الصور ذات الحركة الواضحة والأغراض الصغيرة: يد تحمل كوباً، بورتريه لشخص يسند خده بيده، أو صورة كاملة لشخص يجلس متربعاً ويرتدي قبعة.",
+    "tagline": "يحوّل موضوع الصورة إلى مجسم واحد من مكعبات الفوكسل، زاهي الألوان وقابل للاقتناء، يمكن التعرّف عليه من النظرة الأولى.",
     "look": "يُعاد بناء الموضوع بمكعبات فوكسل على طريقة ليغو أو ماينكرافت: نِسب مكعبة وظل واضح ووحدات متراكبة طبقة فوق طبقة، مع مبالغة خفيفة في أبرز سماته دون تحويله قسراً إلى شخصية كرتونية. السطح بلاستيك ABS غير لامع تظهر فيه الفواصل بين القطع وظلال تلامس ناعمة، وتنطلق الألوان من الصورة لتصبح ألوان مكعبات ممتلئة ونظيفة مثل الأحمر الساطع والأصفر والأزرق الصافي والأخضر. الخلفية لون سادة أفتح وواسع، ولا يحمل المجسم إلا قاعدة صغيرة أو ظل، مع عنوان قصير ووسوم صغيرة بأسلوب البكسل أو كتيّب التركيب.",
-    "traits": ["مكعبات فوكسل", "ABS غير لامع", "ألوان زاهية", "موضوع واحد", "قطعة للاقتناء"],
+    "traits": ["مكعبات فوكسل", "بلاستيك ABS غير لامع", "ألوان زاهية", "موضوع واحد", "قطعة قابلة للاقتناء"],
     "good": [
       "صور فيها موضوع واحد بشكل بسيط: كلب شيبا، سيارة كلاسيكية، منارة، صبّار في أصيص",
       "أشياء أو مبانٍ بألوان واضحة: كشك هاتف أحمر، سيارة أجرة صفراء، كوخ ملوّن",

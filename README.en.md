@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 035｜Building-Block Reconstruction
+# XXD Panel 035｜Bright Plastic Bricks · Voxel Assembly · Designer Toy Box
 
 **Rebuilds the subject of your photo as one bright, instantly recognisable voxel-block collectible.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Matte plastic bricks with round studs lock together to build people, coffee cups and hats. Every seam stays crisp, like a figurine fresh out of the box.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Straw still pressed to their lips"><br><strong>Straw still pressed to their lips</strong><br>In the shot of someone drinking at the beach, even the long deep-black dress turns into seamed plastic blocks. The person is built boxy and square, yet the bent straw stays pressed to their lips. It looks like someone hit pause mid-sip.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Even the ice cubes have round studs"><br><strong>Even the ice cubes have round studs</strong><br>In the shot of the hand holding coffee, even the ice cubes in the cup sprout round studs. Translucent brown bricks float at an angle on the matte coffee surface. You can still recognise them as ice from that bit of light coming through, yet the sharp corners and studs turn the whole iced coffee into a toy that can't melt.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Keep the subject in highly saturated brick colour blocks so it grabs the eye, using seams and round studs to build depth. Pull the background back to a lighter solid colour with a soft contact shadow underneath. Set those two layers separately in your prompt, and even a cluttered scene settles into a tidy display piece.
+
+Copy this line:
+
+> Build the subject through modular voxel assembly out of matte plastic bricks, keeping clear seams, round studs and highly saturated clean colour blocks; set it against a lighter solid-colour background with a touch of contact shadow, paired with a short pixelated phrase.
+
+**When to use it:** Works on any photo with a clear pose and a small prop: a hand holding a cup, a chin-on-hand portrait, or a full-body shot of someone sitting cross-legged in a hat.
+
+**Formerly:** Building-Block Reconstruction<br>**Keywords:** Voxel blocks · Matte ABS · Bright colour · Single subject · Collectible
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 035 prompt.
 
-- **What it looks like:** The subject is rebuilt in LEGO or Minecraft-style voxel blocks: blocky proportions, a clean silhouette and visible module layers, with its most distinctive part slightly exaggerated but never forced into a cartoon character. The surface is matte ABS plastic with seams between bricks and soft contact shadows, and the colours start from the photo and become full, clean brick colours such as bright red, yellow, pure blue and green. The background is a wide, lighter plain colour with only a small base or shadow under the model, plus a short title and a few pixel or instruction-manual style tags.
-- **Keywords:** Voxel blocks · Matte ABS · Bright colour · Single subject · Collectible
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
